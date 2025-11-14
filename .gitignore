@@ -1,3 +1,4 @@
 node_modules
 .env
 smart-desls-FB-auth-admin.json
+.vercel
